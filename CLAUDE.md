@@ -13,6 +13,7 @@ This is a tutorial/learning project for Claude Code. It is a fresh workspace —
 ## Scripts
 
 - `hello.py` — hello world + prints a short description of the repository.
+- `tictactoe.html` — self-contained web-based tic-tac-toe game (2-player, no dependencies). Open with `open tictactoe.html`.
 
 ## Context
 
