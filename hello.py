@@ -1,0 +1,6 @@
+print("Hello, World!")
+print()
+print("Repository: Claude_Code_Tuto")
+print("Description: A tutorial sandbox for learning and exploring Claude Code features.")
+print("Created: 2026-04-26")
+print("Location: /Users/holmi/Programming/Claude_Code_Tuto")
